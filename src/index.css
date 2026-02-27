@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fff9eb;
+  --color-gold-100: #ffedc2;
+  --color-gold-200: #ffd985;
+  --color-gold-300: #ffbf47;
+  --color-gold-400: #ffa61a;
+  --color-gold-500: #d4af37; /* Primary Gold */
+  --color-gold-600: #b8860b;
+  --color-gold-700: #916a09;
+  --color-gold-800: #73540a;
+  --color-gold-900: #5e450d;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white font-sans;
+  }
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #d4af37 0%, #f2d06b 50%, #d4af37 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #d4af37 0%, #f2d06b 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
